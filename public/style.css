@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9; /* Halka sa saaf background */
+    margin: 0;
+    padding: 0;
+}
+.navbar {
+    background-color: #008080; /* Blue ki jagah ab Teal (Greenish-Blue) color hai */
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar h2 { margin: 0; }
+.follow-section { display: flex; align-items: center; gap: 15px; }
+.btn-follow {
+    background-color: white;
+    color: #008080; /* Text color navbar jaisa */
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.main-container {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 10px;
+}
+.create-post-card, .post-card {
+    background: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+input, textarea {
+    width: 95%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+textarea { height: 50px; resize: none; }
+.btn-primary {
+    background-color: #008080; /* Teal color button */
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.username { font-weight: bold; color: #008080; }
+.post-content { margin: 10px 0; font-size: 16px; }
+.like-btn {
+    background: #e4e6eb;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.divider { border: 0; border-top: 1px solid #eee; margin: 15px 0 10px 0; }
+.single-comment {
+    background-color: #f0f2f5;
+    padding: 6px 10px;
+    border-radius: 6px;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+.comment-form { display: flex; gap: 5px; margin-top: 10px; }
+.comment-field { margin-bottom: 0; width: 80%; }
+.btn-comment {
+    background-color: #e4e6eb;
+    border: none;
+    padding: 0 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+}
