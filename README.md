@@ -26,6 +26,3 @@ A lightweight, functional **Mini Social Media App** developed as part of the Ful
 * **Separation of Concerns:** Frontend files are cleanly structured inside the `public` directory, while backend logic is managed independently in `server.js`.
 * **Adherence to Requirements:** Built strictly according to the core assignment criteria, keeping the codebase efficient, fast, and free of unnecessary overhead.
 
----
-
-Thank you, **CodeAlpha**, for providing this incredible learning experience! 🎯
